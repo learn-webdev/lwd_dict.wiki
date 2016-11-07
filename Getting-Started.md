@@ -34,6 +34,12 @@ Now click the "Preview" button at the top of the Cloud9 window and select "Previ
 
 A browser window should appear in your workspace with the application! If you want to view the application in its own tab, click on the "Browser" button or enter that URL in your browser.
 
+# The Hard Way (run on your own computer)
+
+These instructions are how I got the application running on my local computer with Ubuntu 16.04.
+
+If you know how to install everything on another operating system, please add it to this wiki!
+
 ## Download source code
 
 Make sure you have git installed.
